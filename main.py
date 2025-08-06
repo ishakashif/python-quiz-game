@@ -11,7 +11,7 @@ options = (("A. 116", "B. 117", "C. 118 ", "D. 119"),
            ("A. Whale ", "B. Crocodile", "C. Elephant", "D. Ostrich"),
            ("A. Nitrogen", "B. Oxygen", "C. Carbon-Dioxide", "D. Hydrogen"),
            ("A. 206", "B. 207", "C. 208", "D. 209"),
-           ("A. Mercury", "B. Venus ", "C. Earth", "Dß. Mars"))
+           ("A. Mercury", "B. Venus ", "C. Earth", "D. Mars"))
 
 answers = ("C", "D", "A", "A", "B")
 guesses = []
@@ -24,7 +24,7 @@ for question in questions:
     for option in options[question_num]:
         print(option)
 
-    guess = input("Enter (A, B, C, D: ").upper()
+    guess = input("Enter (A, B, C, D): ").upper()
     guesses.append(guess)
 
     if guess == answers[question_num]:
@@ -33,6 +33,10 @@ for question in questions:
         print(f"Your score is now {score} / 5")
     else:
         print("Wrong answer :(")
+        print(f"{answers[question_num]} is the correct answer!")
 
     question_num += 1
+
+    if score == 5:
+        print("CONGRATULATIONS! YOU GOT A PERFECT SCORE!")
 
