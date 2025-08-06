@@ -8,8 +8,8 @@ questions = ("How many elements are there in the periodic table?: ",
 
 options = (("A. 116", "B. 117", "C. 118 ", "D. 119"),
            ("A. Whale ", "B. Crocodile", "C. Elephant", "D. Ostrich"),
-           ("A. ", "B ", "C. ", "D. "),
-           ("A. ", "B ", "C. ", "D. "),
+           ("A. Nitrogen", "B. Oxygen", "C. Carbon-Dioxide", "D. Hydrogen"),
+           ("A. 206", "B. ", "C. ", "D. "),
            ("A. ", "B ", "C. ", "D. "))
 
 answers = ()
