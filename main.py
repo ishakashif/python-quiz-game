@@ -7,7 +7,7 @@ questions = ("How many elements are there in the periodic table?: ",
              "Which planet in the solar system is the hottest? ")
 
 
-options = (("A. 116", "B. 117", "C. 118 ", "D. 119"),no s
+options = (("A. 116", "B. 117", "C. 118 ", "D. 119"),
            ("A. Whale ", "B. Crocodile", "C. Elephant", "D. Ostrich"),
            ("A. Nitrogen", "B. Oxygen", "C. Carbon-Dioxide", "D. Hydrogen"),
            ("A. 206", "B. 207", "C. 208", "D. 209"),
@@ -23,6 +23,16 @@ for question in questions:
     print(question)
     for option in options[question_num]:
         print(option)
+
+    guess = input("Enter (A, B, C, D: ").upper()
+    guesses.append(guess)
+
+    if guess == answers[question_num]:
+        score += 1
+        print("That's correct!")
+        print(f"Your score is now {score} / 5")
+    else:
+        print("Wrong answer :(")
 
     question_num += 1
 
